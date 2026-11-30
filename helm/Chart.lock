@@ -10,9 +10,9 @@ dependencies:
   version: 1.8.0-rc.5
 - name: onecx-parameter-ui
   repository: oci://ghcr.io/onecx/charts
-  version: 1.10.0-rc.4
+  version: 1.10.0-rc.5
 - name: onecx-parameter-operator
   repository: oci://ghcr.io/onecx/charts
   version: 1.9.0-rc.5
-digest: sha256:e94e61236143d9480fa1980f91d018a1892884b444dd7a855422fc3539a86a96
-generated: "2026-11-26T05:08:47.963703308Z"
+digest: sha256:9a34e4f9ec11c2869ee9e369060bf6d919f81f802da21e4f6570b24244d54016
+generated: "2026-11-30T17:22:50.008656761Z"
