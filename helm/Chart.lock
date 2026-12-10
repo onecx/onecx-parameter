@@ -13,6 +13,6 @@ dependencies:
   version: 1.10.0-rc.6
 - name: onecx-parameter-operator
   repository: oci://ghcr.io/onecx/charts
-  version: 1.9.0-rc.10
-digest: sha256:c85235f81a03baa447c8e8197cddf5a4ee5502dc27cc903b94d134d53972d93f
-generated: "2026-12-09T21:26:33.281194002Z"
+  version: 1.9.0-rc.11
+digest: sha256:c7c79bf272a4fe8e39e6c82af40fc9b2a8376434b03afd348cd4420a5d5c85cc
+generated: "2026-12-10T06:24:48.937861351Z"
